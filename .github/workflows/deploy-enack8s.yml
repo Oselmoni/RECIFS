@@ -1,5 +1,5 @@
 # https://github.com/EPFL-ENAC/epfl-enac-build-push-deploy-action#readme
-name: deploy
+name: deploy-enack8s
 
 'on':
   push:
