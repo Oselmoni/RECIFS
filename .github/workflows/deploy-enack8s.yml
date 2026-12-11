@@ -17,3 +17,4 @@ jobs:
     with:
       org: epfl-lgb # your org
       repo: recifs # your app name, usually the repository name
+      skip_vulnerability_scan: false
